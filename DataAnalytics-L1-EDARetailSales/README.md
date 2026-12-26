@@ -1,15 +1,43 @@
 # Signal or Noise? A Retail Sales EDA
 
-Exploratory analysis of retail transactions that checks whether a pattern beats chance before acting on it.
+Oasis Infobyte Internship | Data Analytics, Level 1  
+**Author:** Himanshuraj Nimse
 
-## Contents
-Cleaning, descriptive statistics, monthly and quarterly trends, demographics, products, correlations, age-category affinity, weekday-hour demand, a shuffle test and recommendations.
+A heatmap can make almost any dataset look like it has a story. This project explores retail sales and then tests whether one tempting pattern, age-based category preference, is more than chance.
 
-## Run
-1. Download "Retail Analysis Large Dataset" from Kaggle.
-2. Save it here as `new_retail_data.csv`.
-3. `pip install -r requirements.txt`
-4. `jupyter notebook retail_sales_eda.ipynb`
+## Dataset
+
+"Retail Sales Dataset" from Kaggle: 1,000 transactions from 2023, with date, customer ID, gender, age, product category, quantity, price and total amount.
+
+## What's inside
+
+- Data inspection, cleaning and descriptive statistics
+- Monthly and quarterly sales trends
+- Customer age and gender breakdown
+- Units sold and revenue by category
+- Correlation heatmap
+- Age-category affinity and weekday-category revenue
+- Shuffle test and recommendations
 
 ## Key findings
-_To be added after running on the real data._
+
+- Q4 was the strongest quarter (126,190) and Q3 the weakest (96,045).
+- May was the best month and September the worst.
+- The three categories earn similar revenue (31.5% to 34.4%).
+- Age preferences looked real in the heatmap, but the shuffle test found no evidence for them (p = 0.521).
+- No customer appears twice, so retention can't be analysed.
+
+## Limitations
+
+The data covers about one year and has no product names or purchase times, so top products are compared at category level only.
+
+## How to run
+
+1. Download the dataset from Kaggle and place `retail_sales_dataset.csv` in this folder.
+2. Set `PATH = "retail_sales_dataset.csv"` in the notebook.
+3. Install the requirements: `pip install -r requirements.txt`
+4. Open the notebook: `jupyter notebook retail_sales_eda.ipynb`
+
+## Tech stack
+
+Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
